@@ -1,3 +1,7 @@
+# Notes
+
+Team: Eraly Zharasuly
+
 **How to run my image:**
 `IMAGE=ghcr.io/eralyzharasuly/cdc-lab2:<commit SHA> docker compose up`, then
 `curl -X POST localhost:8001/say -d '{"text":"hi"}'` and `curl localhost:8002/log`.
